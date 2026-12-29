@@ -2,9 +2,9 @@
 # Local machine already has `tensorflow`: do not run `pip install -r` locally.
 
 streamlit>=1.35
-numpy>=1.26
+numpy>=1.26,<2.4
 nltk>=3.8
-tensorflow-cpu>=2.16,<3
+tensorflow-cpu>=2.16,<2.21
 
 # Only needed to run the notebook
 pandas>=2.1
